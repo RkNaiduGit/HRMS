@@ -1,0 +1,9 @@
+{
+  "name": "hrms-test",
+  "version": "1.0.0",
+  "description": "Minimal test server",
+  "main": "test_app.js",
+  "scripts": {
+    "start": "node test_app.js"
+  }
+}
